@@ -161,15 +161,15 @@ function showResults() {
   const percentage = (score / quizQuestions.length) * 100;
 
   if (percentage === 100) {
-    resultMessage.textContent = "Perfect! marry me already 💕💕💕❤️😘";
+    resultMessage.textContent = "Perfect! soon marrying you mukwano 💕💕💕❤️😘 ";
   } else if (percentage >= 80) {
-    resultMessage.textContent = "Great mummy 💖💖❤️❤️";
+    resultMessage.textContent = "Great mummy 💖💖❤️❤️. your too sweet 🧁 💕";
   } else if (percentage >= 60) {
-    resultMessage.textContent = "Good effort! 😍😍😍";
+    resultMessage.textContent = "Good effort hani! 😍😍😍 your ever mine regardless";
   } else if (percentage >= 40) {
-    resultMessage.textContent = "Not bad! 💖💖";
+    resultMessage.textContent = "Not bad! 💖💖 i really love you";
   } else {
-    resultMessage.textContent = "Keep learning me 😘  mummy ";
+    resultMessage.textContent = "never forget me my babe💝💝, my love for you is in our blood";
   }
 }
 
