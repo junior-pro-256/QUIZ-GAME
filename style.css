@@ -726,7 +726,7 @@ button:hover {
   /* when we hit 480px and below, implement the styles below */
 
   .screen {
-    padding: 0.6rem;
+    padding: 0.7rem;
   }
 
   #start-screen h1 {
@@ -743,7 +743,7 @@ button:hover {
 
   button {
     padding: 9px 20px;
-    font-size: 1rem;
+    font-size: 1.2rem;
   }
 }
 @media (max-width: 360px) {
@@ -758,7 +758,7 @@ button:hover {
   }
 
   #question-text {
-    font-size: 0.5rem;
+    font-size: 0.8rem;
   }
 
   .answer-btn {
@@ -767,6 +767,6 @@ button:hover {
 
   button {
     padding: 6px 15px;
-    font-size: 0.5rem;
+    font-size: 0.7rem;
   }
 }
